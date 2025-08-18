@@ -1,4 +1,4 @@
-# Sudoko - Java
+# Sudoku - Java
 
 Implementação do clássico jogo Sudoku utilizando Java.
 
