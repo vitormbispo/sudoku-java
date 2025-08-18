@@ -300,6 +300,17 @@ public class Tabuleiro {
         System.out.println("\n###################################");
     }
 
+    /**
+     * Exibe uma barra com o progresso do jogo.
+     */
+    public void barraDeProgresso() {
+        final int TAMANHO = 30;
+        final String PREENCHIDO = "#";
+        final String RESTANTE = "-";
+        final float progresso = preenchidos/81.0f;
+        System.out.printf("%s [%s%s]%n",(int)(progresso*100)+"%",PREENCHIDO.repeat((int)(TAMANHO*progresso)),RESTANTE.repeat((int)(TAMANHO*(1-progresso))));
+    }
+
     // Getters
     public Boolean jogoVencido() {
         return venceu;

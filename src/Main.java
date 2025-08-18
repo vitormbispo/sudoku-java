@@ -100,7 +100,7 @@ public class Main {
         while (!tabuleiro.jogoVencido()) {
             tabuleiro.imprimirTabuleiro();
             System.out.println("\nPreenchidos: "+tabuleiro.getPreenchidos());
-
+            tabuleiro.barraDeProgresso();
             System.out.print("\nAdicionar ou remover? (a/r) ->   ");
             String op = scan.nextLine();
             if (op.equalsIgnoreCase("sair")) {
